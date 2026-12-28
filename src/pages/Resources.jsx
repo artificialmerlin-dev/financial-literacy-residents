@@ -9,23 +9,19 @@ export default function Resources() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        The best physician-finance material is free. Pick one or two
-        from each list and ignore the rest until you have questions
-        they don't answer.
+        The best physician-finance material is free.
       </p>
 
       <h2>Sites and podcasts</h2>
       <ul>
         <li>
           <a href="https://whitecoatinvestor.com" target="_blank" rel="noopener noreferrer">White Coat Investor</a>.
-          The most widely read physician-finance site. Sign up for the
-          free 12-week email boot camp. It covers everything on this
-          site and more.
+          The most widely read physician-finance site.
         </li>
         <li>
           <a href="https://bogleheads.org" target="_blank" rel="noopener noreferrer">Bogleheads</a>.
           The canonical reference on index-fund investing. Their wiki
-          page on the three-fund portfolio is a good one-page start.
+          has a one-page overview of the three-fund portfolio.
         </li>
         <li>
           <a href="https://physicianonfire.com" target="_blank" rel="noopener noreferrer">Physician on FIRE</a>.
@@ -34,13 +30,14 @@ export default function Resources() {
         </li>
         <li>
           <a href="https://mrmoneymustache.com" target="_blank" rel="noopener noreferrer">Mr. Money Mustache</a>.
-          Not physician-specific but foundational. Start with "The
-          Shockingly Simple Math Behind Early Retirement."
+          Foundational personal-finance writing, not physician-specific.
+          The post "The Shockingly Simple Math Behind Early Retirement"
+          is the one most people know.
         </li>
         <li>
           <a href="https://choosefi.com" target="_blank" rel="noopener noreferrer">ChooseFI</a>.
           A long-running FI podcast. Episode 021 covers the pillars of
-          financial independence and is a reasonable starting point.
+          financial independence.
         </li>
         <li>
           <a href="https://studentloanplanner.com" target="_blank" rel="noopener noreferrer">Student Loan Planner</a>.
