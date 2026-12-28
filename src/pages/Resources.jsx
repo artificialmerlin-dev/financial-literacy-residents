@@ -16,7 +16,7 @@ export default function Resources() {
       <ul>
         <li>
           <a href="https://whitecoatinvestor.com" target="_blank" rel="noopener noreferrer">White Coat Investor</a>.
-          The most widely read physician-finance site.
+          Where most physicians start.
         </li>
         <li>
           <a href="https://bogleheads.org" target="_blank" rel="noopener noreferrer">Bogleheads</a>.
@@ -30,9 +30,9 @@ export default function Resources() {
         </li>
         <li>
           <a href="https://mrmoneymustache.com" target="_blank" rel="noopener noreferrer">Mr. Money Mustache</a>.
-          Foundational personal-finance writing, not physician-specific.
-          The post "The Shockingly Simple Math Behind Early Retirement"
-          is the one most people know.
+          Influential personal-finance writing, not physician-specific.
+          "The Shockingly Simple Math Behind Early Retirement" is the
+          post most people know.
         </li>
         <li>
           <a href="https://choosefi.com" target="_blank" rel="noopener noreferrer">ChooseFI</a>.

@@ -33,11 +33,12 @@ export default function Insurance() {
         aren't immune to either.
       </p>
       <p>
-        Buy during residency, not as an attending. Your age and health
-        set the price when you sign, and residents qualify for 20 to 40%
-        discounts through group programs. A typical resident premium is
-        $150 to $350 a month, locked in for life if you pick a
-        non-cancelable, guaranteed-renewable policy.
+        Buy during residency, not as an attending. Your age and
+        health set the price when you sign, and residents qualify for
+        20 to 40% discounts through group programs. A typical resident
+        premium runs $75 to $300 a month depending on specialty and
+        coverage, locked in for life if you pick a non-cancelable,
+        guaranteed-renewable policy.
       </p>
 
       <h3>What to insist on</h3>

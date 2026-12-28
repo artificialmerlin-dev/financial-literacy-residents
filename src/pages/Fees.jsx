@@ -26,16 +26,16 @@ export default function Fees() {
 
       <h2>The cost of a 1% fee</h2>
       <p>
-        Picture a physician who invests $40,000 a year for 35 years at a
-        7% gross return. With no advisory fee, the portfolio ends at
-        about $5.9 million. Add a 1% fee each year, and the net return
-        drops to 6%, and the portfolio ends at about $4.8 million. The
-        gap is roughly <strong>$1.1 million</strong>, and it goes to the
-        advisor.
+        Picture a physician who invests $40,000 at the start of each
+        year for 35 years at a 7% gross return. With no advisory fee,
+        the portfolio ends at about $5.9 million. Add a 1% fee each
+        year, and the net return drops to 6%, and the portfolio ends
+        at about $4.7 million. The gap is roughly{' '}
+        <strong>$1.1 million</strong>, and it goes to the advisor.
       </p>
       <p>
-        On a $5 million portfolio, a 1% assets-under-management fee runs
-        $50,000 a year. The index funds the advisor is probably
+        On a $5 million portfolio, a 1% assets-under-management fee
+        runs $50,000 a year. The index funds the advisor is probably
         recommending would cost you about{' '}
         <strong>$1,500 to $2,000 a year</strong> if you bought them
         yourself.
@@ -43,20 +43,20 @@ export default function Fees() {
 
       <h2>Fee-only vs fee-based</h2>
       <p>
-        The language is designed to confuse. A fee-based advisor can
-        still earn commissions on products they sell you. A fee-only
-        advisor is paid only by you. No commissions, no revenue sharing
-        with fund companies. A fiduciary is legally required to act in
-        your best interest. Most advisors aren't fiduciaries.
+        The names are deliberately close. Here's the difference. A
+        fee-based advisor can still earn commissions on products they
+        sell you. A fee-only advisor is paid only by you. No
+        commissions, no revenue sharing with fund companies. A
+        fiduciary is legally required to act in your best interest.
+        Most advisors aren't fiduciaries.
       </p>
 
       <h2>If you want professional help</h2>
       <p>
         There are good reasons to hire someone later in your career.
-        Complex tax situations, estate planning, behavioral coaching
-        during downturns. When you do, hire a fee-only fiduciary who
-        charges a flat or hourly rate rather than a percentage of your
-        assets. A few directories:
+        Divorce, inheritance, selling a practice. When you do, hire a
+        fee-only fiduciary who charges a flat or hourly rate rather
+        than a percentage of your assets. A few directories:
       </p>
       <ul>
         <li>
@@ -72,14 +72,10 @@ export default function Fees() {
           Fee-only advisors who work with younger professionals.
         </li>
       </ul>
-      <p>
-        As a resident, you almost certainly don't need any advisor at
-        all. A target-date fund or total-stock-market index fund handles
-        everything.
-      </p>
 
       <p className="source">
-        Fee-impact numbers assume annual compounding at the stated
+        Fee-impact numbers assume $40,000 annual contributions made at
+        the start of each year and annual compounding at the stated
         returns.
       </p>
 

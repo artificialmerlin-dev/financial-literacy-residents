@@ -39,9 +39,8 @@ export default function IndexFunds() {
 
       <h2>Why not pick stocks?</h2>
       <p>
-        The data on active management is ugly. The SPIVA Scorecard (S&amp;P
-        Dow Jones Indices) tracks every actively managed US fund and
-        compares it to the right index.
+        The SPIVA Scorecard (S&amp;P Dow Jones Indices) tracks every
+        actively managed US fund and compares it to the right index.
       </p>
 
       <div className="table-wrap">
@@ -65,11 +64,10 @@ export default function IndexFunds() {
       </p>
 
       <p>
-        These aren't cherry-picked numbers. SPIVA accounts for funds that
-        closed or merged, which happens to the worst performers, so the
-        real failure rate is at least this bad. If the pros can't beat
-        the index, you probably won't either. Especially between call
-        nights.
+        SPIVA accounts for funds that closed or merged, which happens
+        to the worst performers, so the real failure rate is at least
+        this bad. If the pros can't beat the index, you probably won't
+        either. Especially between call nights.
       </p>
 
       <h3>The behavior gap</h3>
@@ -77,31 +75,31 @@ export default function IndexFunds() {
         Investors in good funds still underperform those funds, because
         they buy after prices rise and sell after they fall. Research
         pegs this behavior gap at 1 to 3% a year over long periods.
-        Hundreds of thousands of dollars over a career. The problem isn't
-        the fund. It's the investor.
+        Hundreds of thousands of dollars over a career. The problem
+        isn't the fund. It's the investor.
       </p>
 
       <h3>Survivorship bias</h3>
       <p>
         You'll hear about the colleague who bought Tesla at $30. You
-        won't hear about the dozens who picked losers or sold too early.
-        Winners talk, losers stay quiet. You wouldn't judge a drug from a
-        single case report. Don't judge an investment strategy from the
-        case reports either.
+        won't hear about the dozens who picked losers or sold too
+        early. Winners talk, losers stay quiet. You wouldn't judge a
+        drug from a single case report. Don't judge an investment
+        strategy from the case reports either.
       </p>
 
       <h2>The Buffett bet</h2>
       <p>
         In 2008 Warren Buffett bet $1 million that a simple S&amp;P 500
         index fund would beat a hand-picked portfolio of five
-        funds-of-hedge-funds over ten years. A professional asset manager
-        picked the hedge-fund side.
+        funds-of-hedge-funds over ten years. A professional asset
+        manager picked the hedge-fund side.
       </p>
       <p>
-        Over the full ten years the S&amp;P 500 index fund returned about{' '}
-        <strong>8.5% a year</strong>. The five funds-of-funds returned
-        between <strong>0.3% and 6.5% a year</strong>. Fees ate most of
-        what the hedge funds did make.
+        Over the full ten years the S&amp;P 500 index fund returned
+        about <strong>8.5% a year</strong>. The five funds-of-funds
+        returned between <strong>0.3% and 6.5% a year</strong>. Fees
+        ate most of what the hedge funds did make.
       </p>
       <blockquote>
         <p>"Performance comes, performance goes. Fees never falter."</p>
@@ -112,10 +110,11 @@ export default function IndexFunds() {
       <p>
         If you want zero decisions, buy one target-date retirement fund
         (Vanguard Target Retirement 2065 at 0.08%) or one total
-        stock-market fund. A target-date fund shifts from stocks to bonds
-        as you age. A total stock-market fund is 100% stocks. More
-        growth, more short-term swings. Either works for a resident with
-        30-plus years until retirement.
+        stock-market fund. A target-date fund shifts from stocks to
+        bonds as you age. A total stock-market fund is 100% stocks.
+        More growth, more short-term swings. Either works for a
+        resident with 30-plus years until retirement. If you'd
+        panic-sell in a 30% drop, pick the target-date fund.
       </p>
 
       <h3>VTSAX vs VT</h3>
@@ -123,26 +122,26 @@ export default function IndexFunds() {
         If you pick a Vanguard total stock-market fund, you have two
         common choices. VTSAX (Vanguard Total Stock Market Index Fund
         Admiral Shares) holds US stocks only. VT (Vanguard Total World
-        Stock ETF) holds US and international stocks in one fund, so you
-        get international exposure with a single purchase instead of
-        buying a separate international fund.
+        Stock ETF) holds US and international stocks in one fund, so
+        you get international exposure with a single purchase instead
+        of buying a separate international fund.
       </p>
       <p>
-        Expense ratios: VTSAX is 0.04%, VT is 0.06% (Vanguard, as of
-        December 24, 2026). An expense ratio is the yearly fee the fund
-        takes out of your money to run itself. 0.06% means $6 a year on
-        every $10,000 you have in the fund. The number looks tiny, but
-        it comes out every year for decades, so small differences in
-        expense ratio add up to real money over a career. That's why the
-        default rule is to pick the cheapest fund that covers what you
-        want to own.
+        VTSAX is a mutual fund with a $3,000 minimum. VT is an ETF with
+        no minimum; you can buy one share at a time. Expense ratios:
+        VTSAX is 0.04%, VT is 0.06% (Vanguard, as of December 24,
+        2026). An expense ratio is the yearly fee the fund takes out of
+        your money to run itself. 0.06% means $6 a year on every
+        $10,000 in the fund. That fee comes out every year. Over a
+        career, small differences compound into tens of thousands of
+        dollars. Pick the cheapest fund that owns what you want.
       </p>
 
       <h3>The three-fund portfolio</h3>
       <p>
-        Want a little more control? The Bogleheads three-fund portfolio
-        covers US stocks, international stocks, and US bonds with three
-        separate index funds.
+        The Bogleheads three-fund portfolio covers US stocks,
+        international stocks, and US bonds with three separate index
+        funds.
       </p>
       <div className="table-wrap">
         <table>
@@ -161,10 +160,6 @@ export default function IndexFunds() {
           </tbody>
         </table>
       </div>
-      <p>
-        The jump from 0.00% to 0.11% looks like nothing. On a $3M
-        portfolio held for 30 years, it's tens of thousands of dollars.
-      </p>
 
       <p className="source">
         Fund data from Vanguard, Fidelity, and Schwab as of late 2026.

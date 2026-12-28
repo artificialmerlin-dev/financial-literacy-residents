@@ -13,7 +13,7 @@ const faq = [
   },
   {
     question: 'What is the new RAP plan?',
-    answer: 'The Repayment Assistance Plan, created by the 2025 tax law, took effect July 1, 2026. Payments are 1 to 10% of full AGI (not discretionary income), with forgiveness after 30 years. At physician incomes RAP produces higher payments than PAYE.',
+    answer: 'The Repayment Assistance Plan, created by the 2025 tax law, took effect July 1, 2026. Payments scale with AGI, from a $10 monthly floor at low income up to 10% at high income, based on full AGI (not discretionary). Forgiveness is at 30 years.',
   },
 ]
 
@@ -25,17 +25,17 @@ export default function Loans() {
       <h1>{c.title}</h1>
       <p className="subtitle">
         Decide up front whether you're going for Public Service Loan
-        Forgiveness. That choice drives everything else.
+        Forgiveness.
       </p>
 
       <h2>Takeaway</h2>
       <p>
         Stay on an income-driven repayment (IDR) plan during residency.
         Don't refinance federal loans until you're sure you aren't going
-        for PSLF. Refinancing is permanent and takes PSLF off the table.
-        If you'll work at a nonprofit after training, PSLF usually wins.
-        If not, pay the loans off fast in your first 2 to 5 attending
-        years.
+        for PSLF. Refinanced loans can't be moved back to federal
+        programs. If you'll work at a nonprofit after training, PSLF
+        usually wins. If not, pay the loans off fast in your first few
+        attending years.
       </p>
 
       <h2>The two paths</h2>
@@ -44,10 +44,10 @@ export default function Loans() {
         monthly payments. That's 10 years of full-time work for a
         501(c)(3) employer. Most academic medical centers, teaching
         hospitals, and VA hospitals qualify. Forgiveness is tax-free.
-        $0 payments count toward the 120 as long as you're on an IDR plan,
-        so residency years get you a long way there. A five-year residency
-        shows up to your first attending job with 60 of the 120 payments
-        already done.
+        $0 payments count toward the 120 as long as you're on an IDR
+        plan, so residency years get you a long way there. A five-year
+        residency shows up to your first attending job with 60 of the
+        120 payments already done.
       </p>
       <p>
         If you're going for PSLF, keep your residency payments as low as
@@ -58,17 +58,17 @@ export default function Loans() {
         If you'll work in private practice or a for-profit group, PSLF
         isn't available. Stay on IDR during residency so payments are
         cheap. As an attending, throw everything you can at the loan
-        principal. Plenty of physicians clear $200,000-plus in two or
-        three years. After residency, refinancing to a lower rate can
-        save tens of thousands in interest, but only if you're sure
-        PSLF is off the table.
+        principal. Plenty of physicians clear $200,000-plus in a few
+        years. After residency, refinancing to a lower rate can save
+        tens of thousands in interest, but only if you're sure PSLF is
+        off your path.
       </p>
 
       <h2>The IDR plans today</h2>
       <p>
         PAYE charges 10% of discretionary income with forgiveness after
-        20 years. It's been the go-to plan for residents on the PSLF path.
-        The 2025 tax law ends PAYE for everyone by{' '}
+        20 years. Most residents pursuing PSLF used it. The 2025 tax
+        law ends PAYE for everyone by{' '}
         <strong>July 1, 2028</strong>. New borrowers on or after July 1,
         2026 never had access. Already on PAYE? Stay on it until the
         sunset date.
@@ -80,24 +80,27 @@ export default function Loans() {
       </p>
       <p>
         RAP, the Repayment Assistance Plan, took effect July 1, 2026.
-        Payments are 1 to 10% of full AGI, not discretionary income.
-        Forgiveness is at 30 years. At physician incomes, RAP payments
-        come out higher than PAYE.
+        Payments scale with AGI, from a $10 monthly floor at low income
+        up to 10% at high income. It's based on full AGI, not
+        discretionary income. Forgiveness is at 30 years. At physician
+        incomes, RAP payments come out higher than PAYE.
       </p>
       <p>
-        SAVE is dead. A federal court struck it down in March 2026. Your
-        servicer sends a notice and you have{' '}
+        SAVE is dead. A federal court struck it down in March 2026.
+        Your servicer sends a notice and you have{' '}
         <strong>90 days from that notice</strong> to choose another IDR
         plan, or you're moved onto a standard plan. Months you spent in
-        SAVE forbearance don't count toward PSLF or IDR forgiveness.
+        SAVE forbearance don't count toward PSLF or IDR forgiveness. A
+        buyback may be available for some months. Check with your
+        servicer.
       </p>
 
       <h2>The cardinal rule</h2>
       <p>
-        Never refinance federal loans if there's any chance you'll pursue
-        PSLF. Refinancing turns federal loans into private loans and
-        permanently disqualifies them from PSLF, IDR, and federal
-        protections. There's no going back.
+        Never refinance federal loans if there's any chance you'll
+        pursue PSLF. Refinancing turns federal loans into private loans
+        and permanently disqualifies them from PSLF, IDR, and federal
+        protections.
       </p>
 
       <h2>Where to run the real numbers</h2>
@@ -109,7 +112,8 @@ export default function Loans() {
         </li>
         <li>
           <a href="https://students-residents.aamc.org/financial-aid-resources/medloans-organizer-and-calculator-mloc" target="_blank" rel="noopener noreferrer">AAMC MedLoans Organizer</a>.
-          Free for trainees at AAMC member schools. Built for medical loans.
+          Free for trainees at AAMC member schools. Built for medical
+          loans.
         </li>
         <li>
           <a href="https://www.studentloanplanner.com/free-student-loan-calculator/" target="_blank" rel="noopener noreferrer">Student Loan Planner</a>.
@@ -117,8 +121,7 @@ export default function Loans() {
         </li>
       </ul>
       <p>
-        For complicated situations (married filing separately, mixed
-        federal and private loans, fellowship on top of residency), a
+        For complicated situations like married filing separately, a
         paid consult with a student-loan specialist usually pays for
         itself.
       </p>

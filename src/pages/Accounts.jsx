@@ -24,21 +24,21 @@ export default function Accounts() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} faq={faq} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        The accounts to use, in order, with the numbers that matter for
-        2026 and 2027.
+        The accounts to use, in order.
       </p>
 
       <h2>Takeaway</h2>
       <p>
-        During residency, use the Roth versions of your accounts. Capture
-        your employer match first. Then a Roth IRA. Then more Roth 403(b).
-        Then an HSA if you qualify. Pick a single low-cost index fund or
-        target-date fund inside each account and leave it alone.
+        During residency, use the Roth versions of your accounts.
+        Capture your employer match first. Then a Roth IRA. Then more
+        Roth 403(b). Then an HSA if you qualify. Pick a single low-cost
+        index fund or target-date fund inside each account and leave it
+        alone.
       </p>
 
       <h2>Priority order</h2>
       <ol>
-        <li>Employer match on the 403(b) or 401(k). Free money.</li>
+        <li>Employer match on the 403(b) or 401(k). Take it.</li>
         <li>Max your Roth IRA ($7,500).</li>
         <li>Increase your 403(b) toward the employee limit.</li>
         <li>457(b) if your employer offers one. The limit is separate from the 403(b).</li>
@@ -49,8 +49,9 @@ export default function Accounts() {
       <h2>Roth vs Traditional</h2>
       <p>
         Traditional contributions lower your taxable income today. You
-        pay tax when you pull the money out in retirement. It helps most
-        when your current rate is higher than your expected rate later.
+        pay tax when you pull the money out in retirement. It helps
+        most when your current rate is higher than your expected rate
+        later.
       </p>
       <p>
         Roth contributions use after-tax dollars. All growth and
@@ -60,10 +61,10 @@ export default function Accounts() {
       <p>
         On a $65,000 resident salary you're in the <strong>12%</strong>{' '}
         marginal federal bracket. After the standard deduction, taxable
-        income is about $48,900, which is all inside the 12% bracket. As
-        an attending you'll be in the 32 to 37% bracket. Paying 12% now
-        instead of 32 to 37% later is one of the best deals the tax code
-        hands you during training.
+        income is about $48,900, which is all inside the 12% bracket.
+        As an attending you'll be in the 32 to 37% bracket. 12% now
+        instead of 32 to 37% later. That gap is the whole reason to go
+        Roth now.
       </p>
 
       <h2>The accounts, briefly</h2>
@@ -80,26 +81,26 @@ export default function Accounts() {
       <p>
         Some hospitals offer one. The contribution limit is{' '}
         <strong>separate</strong> from the 403(b), so you can use both.
-        No early-withdrawal penalty either, which is a real advantage.
+        No early-withdrawal penalty either.
       </p>
 
       <h3>Roth IRA</h3>
       <p>
         You open this yourself at Vanguard, Fidelity, or Schwab. During
-        residency you're well under the income phase-out. Once you're an
-        attending the phase-out matters and most physicians use the
+        residency you're well under the income phase-out. Once you're
+        an attending the phase-out matters and most physicians use the
         Backdoor Roth (contribute to a Traditional IRA, convert right
         away). You only need the Backdoor once your income is above
-        roughly $153,000.
+        roughly $153,000, and it works cleanly only if you have no
+        other pre-tax IRA balances.
       </p>
 
       <h3>HSA</h3>
       <p>
         You need a qualifying high-deductible health plan to use one.
         It's triple tax-advantaged: pre-tax contributions, tax-free
-        growth, tax-free withdrawals for medical expenses. If you can
-        pay medical bills out of pocket, let the HSA sit and grow as a
-        quiet retirement account.
+        growth, tax-free withdrawals for medical expenses. Pay medical
+        bills out of pocket if you can. Let the HSA grow.
       </p>
 
       <h2>Contribution limits</h2>
@@ -130,10 +131,10 @@ export default function Accounts() {
         Once your income tops the Roth IRA phase-out, you can still get
         money into a Roth IRA. You contribute to a Traditional IRA
         (non-deductible) and immediately convert it to Roth. No
-        additional tax on the conversion, because you already paid tax on
-        the contribution. It only works cleanly if you have no other
+        additional tax on the conversion, because you already paid tax
+        on the contribution. It only works cleanly if you have no other
         pre-tax IRA balances (the pro-rata rule). During residency you
-        don't need this. Just contribute straight to a Roth IRA.
+        don't need this. Contribute straight to a Roth IRA.
       </p>
 
       <p className="source">

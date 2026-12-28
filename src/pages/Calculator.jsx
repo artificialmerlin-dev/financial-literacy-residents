@@ -20,8 +20,7 @@ export default function Calculator() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} faq={faq} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        Financial independence comes down to one number: your savings
-        rate.
+        Your savings rate is the number that matters.
       </p>
 
       <h2>Three scenarios</h2>
@@ -43,10 +42,10 @@ export default function Calculator() {
         </li>
       </ul>
       <p>
-        That last scenario is where most of the leverage sits in
-        physician finance. Keep expenses at resident levels for 3 to 5
-        years after training, while take-home income jumps 4 to 6x, and
-        decades of saving compress into a few years.
+        The last scenario is where physicians get rich fast. Keep
+        spending flat for 3 to 5 years after training. Your take-home
+        jumps 4x or more. You compress decades of saving into a few
+        years.
       </p>
 
       <h2>The 25× rule</h2>

@@ -93,7 +93,7 @@ export const chapters = [
     path: '/credit-cards',
     nav: 'Credit Cards',
     title: 'Credit Cards and Travel Rewards',
-    desc: 'Chase trifecta, transfer partners, a real example trip.',
+    desc: 'Chase trifecta, transfer partners, a worked example trip.',
     meta: {
       title: 'Credit Cards and Travel Rewards for Residents',
       description: 'The Chase trifecta, how Ultimate Rewards transfers work, and a realistic worked example booking a trip with points.',

@@ -9,17 +9,17 @@ export default function Taxes() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        Your current bracket, and the one you're headed into, shapes
-        almost every money decision during training.
+        Know your bracket. It's why Roth beats Traditional for you
+        right now.
       </p>
 
       <h2>Takeaway</h2>
       <p>
         You're in the <strong>12% federal bracket</strong> on a typical
-        resident salary. Your effective federal income tax rate is only
-        about <strong>8.6%</strong> of gross pay. That's low enough to
-        make Roth contributions a no-brainer. You'll be in a 32 to 37%
-        bracket for the rest of your career.
+        resident salary. Your effective federal income tax rate is
+        only about <strong>8.6%</strong> of gross pay. That's why you
+        go Roth. You'll be in a 32 to 37% bracket for the rest of your
+        career.
       </p>
 
       <h2>Federal tax brackets, single filers</h2>
@@ -59,35 +59,34 @@ export default function Taxes() {
         <li>12% on the next $36,500 = $4,380.</li>
         <li><strong>Total federal income tax: $5,620.</strong> That's 8.6% of $65,000 gross.</li>
       </ul>
-      <p>
-        Your marginal rate is 12%. Every extra dollar of taxable income
-        under $50,400 is taxed at 12%. Your effective rate on gross pay
-        is about 8.6%.
-      </p>
 
       <h2>Where your rate is headed</h2>
       <p>
-        As an attending earning $400,000-plus, you'll be in the 32 to 37%
-        marginal bracket. Every dollar you put in a Roth account during
-        residency locks in a built-in arbitrage. You pay 12% now instead
-        of 32 to 37% later.
+        As an attending earning $400,000-plus, you'll be in the 32 to
+        37% marginal bracket. Every Roth dollar you contribute during
+        residency gets taxed at 12% instead of 32 to 37% later. That's
+        the whole case for Roth during training.
       </p>
 
       <h2>Tax moves during residency</h2>
       <p>
         Maximize Roth contributions. Your low bracket makes this the
         best time to pay the tax now and let the money grow tax-free
-        for decades.
+        for decades. One exception: if a Roth contribution competes
+        with building a small emergency fund or paying off a
+        credit-card balance, fund the emergency and kill the card
+        first.
       </p>
       <p>
         Student loan interest deduction. You can deduct up to{' '}
-        <strong>$2,500</strong> of student loan interest paid. For 2026,
-        the deduction phases out between{' '}
+        <strong>$2,500</strong> of student loan interest paid. For
+        2026, the deduction phases out between{' '}
         <strong>$85,000 and $100,000</strong> of MAGI for single filers
         ($175,000 to $205,000 for joint filers), so most residents
-        qualify fully. It's an above-the-line deduction, which means you
-        get it even if you take the standard deduction. Your servicer
-        sends you Form 1098-E each January. Any tax software handles it.
+        qualify fully. It's an above-the-line deduction, which means
+        you get it even if you take the standard deduction. Your
+        servicer sends you Form 1098-E each January. Any tax software
+        handles it.
       </p>
       <p>
         HSA contributions if you have a qualifying high-deductible
@@ -98,9 +97,9 @@ export default function Taxes() {
       <h3>State income tax varies a lot</h3>
       <p>
         Texas and Florida have no state income tax. Maryland lands
-        around 7 to 8% combined state and county. California's top rate
-        is 13.3%. It matters when you compare residency or attending
-        offers.
+        around 7 to 8% combined state and county. California's top
+        rate is 13.3%. It matters when you compare residency or
+        attending offers.
       </p>
 
       <p className="source">

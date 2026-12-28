@@ -9,8 +9,8 @@ export default function CreditCards() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        A tool for building credit and earning travel rewards, if and
-        only if you pay the statement balance in full every month.
+        A tool for building credit and earning travel rewards. Only if
+        you pay the statement balance in full every month.
       </p>
 
       <h2>The only rule</h2>
@@ -26,19 +26,17 @@ export default function CreditCards() {
         Rewards are a percentage of your spending returned as points.
         You can redeem them for cash back, book travel through a card
         issuer's portal, or transfer them to airline and hotel loyalty
-        programs. Transfers are usually worth the most. That's where
-        this actually gets interesting.
+        programs. Transfers are usually worth the most.
       </p>
 
       <h2>The Chase trifecta</h2>
       <p>
-        Three Chase cards together cover most spending categories while
-        keeping annual fees low:
+        Three Chase cards cover most spending for one $95 annual fee:
       </p>
       <ul>
         <li>
-          <strong>Chase Sapphire Preferred</strong> ($95/year). The
-          anchor card. Earns 3x on dining, 2x on travel, and unlocks
+          <strong>Chase Sapphire Preferred</strong> ($95/year). Your
+          main card. Earns 3x on dining, 2x on travel, and unlocks
           transfers to airline and hotel partners.
         </li>
         <li>
@@ -83,10 +81,10 @@ export default function CreditCards() {
 
       <h2>A realistic example</h2>
       <p>
-        You open a Chase Sapphire Preferred, hit the welcome bonus
-        (historically about 60,000 to 75,000 points for a few thousand
-        dollars of spend in the first three months), and want to use it
-        on a trip to Europe.
+        You open a Chase Sapphire Preferred and hit the welcome bonus.
+        Historically that's about 60,000 to 75,000 points for a few
+        thousand dollars of spend in the first three months. You want
+        to use it on a trip to Europe.
       </p>
       <p>
         Transfer 60,000 to 80,000 Ultimate Rewards points to United and
