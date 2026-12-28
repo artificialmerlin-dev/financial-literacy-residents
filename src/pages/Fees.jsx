@@ -1,114 +1,87 @@
-import Stat from '../components/Stat'
-import Rule from '../components/Rule'
-import SideNote from '../components/SideNote'
 import PageSEO from '../components/PageSEO'
-import RelatedLinks from '../components/RelatedLinks'
+import Pager from '../components/Pager'
+import { chapterByPath } from '../chapters'
 
 const faq = [
   {
-    question: 'How much does a 1% financial advisor fee cost over a career?',
-    answer: '$1.34 million over a 35-year physician career, assuming $40K/year contributions at 7% return.',
+    question: 'How much does a 1% advisor fee cost over a career?',
+    answer: 'On the assumptions used on this page ($40,000 per year for 35 years at a 7% gross return), a 1% fee shaves about $1.1 million off the ending balance.',
   },
   {
-    question: 'What is a fee-only fiduciary financial advisor?',
-    answer: 'A fiduciary is legally required to act in your best interest. Fee-only means they are paid directly by you (flat fee or hourly), not by commissions on products they sell. Fewer than 2% of financial advisors meet this standard.',
+    question: 'What is a fee-only fiduciary?',
+    answer: 'A fee-only fiduciary is paid directly by you (flat fee, hourly, or as a percentage of assets) and is legally required to act in your best interest. They do not take commissions from the products they recommend.',
   },
 ]
 
 export default function Fees() {
+  const c = chapterByPath('/fees')
   return (
     <article className="page">
-      <PageSEO
-        title="How 1% Advisory Fees Cost Physicians $1.34 Million — Fee-Only Alternatives"
-        description="A 1% financial advisor fee costs a physician $1.34 million over a 35-year career. Learn the difference between fee-only and fee-based advisors, and find fiduciary directories."
-        path="/fees"
-        faq={faq}
-      />
-      <span className="section-number">03</span>
-      <h1>The Fee Problem</h1>
-      <p className="caption" style={{ marginBottom: '0.5rem' }}>4 min read</p>
+      <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} faq={faq} />
+      <h1>{c.title}</h1>
       <p className="subtitle">
-        The most important number in investing is the one your advisor hopes you never calculate.
+        You almost certainly don't need an advisor as a resident. When you do,
+        pay a flat fee, not a percentage of your assets.
       </p>
 
-      <Stat value="$1.34M" label="What a 1% advisory fee costs a physician over a 35-year career" />
-
-      <Rule />
-
-      <h2>The Math</h2>
+      <h2>The cost of a 1% fee</h2>
       <p>
-        Consider a physician who contributes <strong>$40,000 per year</strong> to investment accounts over
-        a <strong>35-year career</strong>, earning a <strong>7% gross return</strong>. Without any advisory
-        fee, this portfolio grows to approximately <strong>$5.9 million</strong>. With a 1% annual advisory
-        fee — often called an AUM (assets under management) fee — reducing net returns to 6%, the portfolio
-        reaches roughly <strong>$4.6 million</strong>.
-        The difference — <strong>$1.34 million</strong> — goes to the advisor.
+        Consider a physician who invests $40,000 a year for 35 years at a 7%
+        gross return. With no advisory fee, the portfolio ends at about
+        $5.9 million. With a 1% fee each year — reducing the net return to
+        6% — it ends at about $4.8 million. The difference is roughly{' '}
+        <strong>$1.1 million</strong>, and it goes to the advisor.
       </p>
       <p>
-        On a $5 million portfolio, a 1% fee means paying <strong>$50,000 per year</strong>. For what?
-        In most cases, for purchasing the same index funds you could buy yourself for roughly
-        <strong> $120 per year</strong> in fund expenses.
+        On a $5 million portfolio, a 1% assets-under-management fee is
+        $50,000 per year. The index funds the advisor is probably recommending
+        would cost you about <strong>$1,500 to $2,000 a year</strong> if you
+        bought them yourself.
       </p>
 
-      <SideNote>
-        Assumptions: $40,000 annual contributions, 7% gross annual return, 35-year accumulation period,
-        1% annual advisory fee deducted from assets under management.
-      </SideNote>
-
-      <Rule />
-
-      <h2>Fee-Only vs Fee-Based</h2>
+      <h2>Fee-only vs fee-based</h2>
       <p>
-        The financial advice industry has a terminology problem. A <strong>"fee-based"</strong> advisor
-        can still earn commissions on products they sell you — the word "fee" in the title is misleading.
-        A <strong>"fee-only"</strong> advisor earns compensation only from the fees you pay directly,
-        with no commissions, kickbacks, or revenue sharing from fund companies. Fewer than <strong>2%</strong> of
-        financial advisors in the United States meet the fee-only fiduciary standard.
-      </p>
-      <p>
-        A <strong>fiduciary</strong> is legally required to act in your best interest. Most financial
-        advisors are not fiduciaries — they're salespeople who earn commissions on the products
-        they recommend to you.
+        The language is designed to confuse. A <strong>fee-based</strong>{' '}
+        advisor can still earn commissions on products they sell you. A{' '}
+        <strong>fee-only</strong> advisor is paid only by you — no
+        commissions, no revenue sharing with fund companies. A{' '}
+        <strong>fiduciary</strong> is legally required to act in your best
+        interest; most advisors are not fiduciaries.
       </p>
 
-      <Rule />
-
-      <h2>If You Want Professional Help</h2>
+      <h2>If you want professional help</h2>
       <p>
-        There are legitimate reasons to hire an advisor — complex tax situations, estate planning,
-        behavioral coaching during market downturns. If you do, seek a <strong>fee-only fiduciary</strong> who
-        charges a flat fee or hourly rate rather than a percentage of your assets. Three directories
-        that list vetted fee-only advisors:
+        There are good reasons to hire someone later in your career — complex
+        tax situations, estate planning, behavioral coaching during
+        downturns. When you do, hire a fee-only fiduciary who charges a flat
+        or hourly rate rather than a percentage of your assets. A few
+        directories:
       </p>
+      <ul>
+        <li>
+          <a href="https://napfa.org" target="_blank" rel="noopener noreferrer">NAPFA</a>{' '}
+          — the National Association of Personal Financial Advisors.
+        </li>
+        <li>
+          <a href="https://garrettplanningnetwork.com" target="_blank" rel="noopener noreferrer">Garrett Planning Network</a>{' '}
+          — hourly, as-needed planners.
+        </li>
+        <li>
+          <a href="https://xyplanningnetwork.com" target="_blank" rel="noopener noreferrer">XY Planning Network</a>{' '}
+          — fee-only advisors who work with younger professionals.
+        </li>
+      </ul>
       <p>
-        <strong><a href="https://napfa.org" target="_blank" rel="noopener noreferrer">NAPFA</a></strong> (napfa.org) — the National Association of Personal Financial Advisors,
-        the largest professional association of fee-only financial planners.
-      </p>
-      <p>
-        <strong><a href="https://garrettplanningnetwork.com" target="_blank" rel="noopener noreferrer">Garrett Planning Network</a></strong> (garrettplanningnetwork.com) — a network of hourly,
-        as-needed financial planners. Pay only for the time you use.
-      </p>
-      <p>
-        <strong><a href="https://xyplanningnetwork.com" target="_blank" rel="noopener noreferrer">XY Planning Network</a></strong> (xyplanningnetwork.com) — fee-only advisors who specialize
-        in working with Gen X and Gen Y clients, many of whom serve physicians.
-      </p>
-
-      <p>
-        <strong>You probably don't need a financial advisor during residency</strong> — a target-date fund
-        or total stock market index fund handles everything. These directories are useful later, when
-        you're an attending with a more complex financial picture (multiple income sources, real estate,
-        practice ownership).
+        You almost certainly do not need a financial advisor during
+        residency. A target-date fund or total-stock-market index fund
+        handles everything you need to decide.
       </p>
 
       <p className="source">
-        Fee impact calculations assume annual compounding. Advisor prevalence data: Investment News, 2024 survey.
+        Fee-impact numbers assume annual compounding at the stated returns.
       </p>
 
-      <RelatedLinks links={[
-        { to: '/investing', label: 'Investing' },
-        { to: '/accounts', label: 'Retirement Accounts' },
-        { to: '/resources', label: 'Resources' },
-      ]} />
+      <Pager path={c.path} />
     </article>
   )
 }

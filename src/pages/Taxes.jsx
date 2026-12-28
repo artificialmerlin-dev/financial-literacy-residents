@@ -1,127 +1,115 @@
-import Rule from '../components/Rule'
-import SideNote from '../components/SideNote'
 import PageSEO from '../components/PageSEO'
-import RelatedLinks from '../components/RelatedLinks'
+import Pager from '../components/Pager'
+import { chapterByPath } from '../chapters'
 
 export default function Taxes() {
+  const c = chapterByPath('/taxes')
   return (
     <article className="page">
-      <PageSEO
-        title="Tax Strategy for Medical Residents — Brackets, Deductions & Roth Contributions 2026"
-        description="2026 federal tax brackets, standard deduction, effective tax rates for residents, student loan interest deduction, and why Roth contributions matter during training."
-        path="/taxes"
-      />
-      <span className="section-number">04</span>
-      <h1>Taxes</h1>
-      <p className="caption" style={{ marginBottom: '0.5rem' }}>5 min read</p>
+      <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} />
+      <h1>{c.title}</h1>
       <p className="subtitle">
-        Understanding your bracket today — and where it is headed — shapes every financial decision.
+        Your current bracket, and where it is headed, shapes almost every
+        other financial decision during training.
       </p>
 
-      <Rule />
+      <h2>Takeaway</h2>
+      <p>
+        You're in the <strong>12% federal bracket</strong> on a typical
+        resident salary. Your <strong>effective</strong> federal income tax
+        rate is only about <strong>8.6%</strong> of gross pay. That's low
+        enough to make Roth contributions nearly automatic — you'll be in a
+        32–37% bracket for the rest of your career.
+      </p>
 
-      <h2>2026 Federal Tax Brackets (Single Filers)</h2>
+      <h2>Federal tax brackets, single filers</h2>
       <div className="table-wrap">
-      <table>
-        <thead>
-          <tr>
-            <th>Rate</th>
-            <th>Taxable Income</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>10%</td><td>$0 - $11,925</td></tr>
-          <tr><td>12%</td><td>$11,926 - $48,475</td></tr>
-          <tr><td>22%</td><td>$48,476 - $103,350</td></tr>
-          <tr><td>24%</td><td>$103,351 - $197,300</td></tr>
-          <tr><td>32%</td><td>$197,301 - $250,525</td></tr>
-          <tr><td>35%</td><td>$250,526 - $626,350</td></tr>
-          <tr><td>37%</td><td>Over $626,350</td></tr>
-        </tbody>
-      </table>
+        <table>
+          <thead>
+            <tr>
+              <th>Rate</th>
+              <th>2026 taxable income</th>
+              <th>2027 taxable income</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr><td>10%</td><td>$0 – $12,400</td><td>$0 – $12,750</td></tr>
+            <tr><td>12%</td><td>$12,401 – $50,400</td><td>$12,751 – $51,775</td></tr>
+            <tr><td>22%</td><td>$50,401 – $105,700</td><td>$51,776 – $108,575</td></tr>
+            <tr><td>24%</td><td>$105,701 – $201,775</td><td>$108,576 – $207,350</td></tr>
+            <tr><td>32%</td><td>$201,776 – $256,225</td><td>$207,351 – $263,325</td></tr>
+            <tr><td>35%</td><td>$256,226 – $640,600</td><td>$263,326 – $661,375</td></tr>
+            <tr><td>37%</td><td>Over $640,600</td><td>Over $661,375</td></tr>
+          </tbody>
+        </table>
       </div>
+      <p>
+        Standard deduction (single): <strong>$16,100 in 2026</strong>,
+        $16,600 in 2027.
+      </p>
 
       <h3>How brackets actually work</h3>
       <p>
-        <strong>Important: you don't pay 22% on all of your income.</strong> Tax brackets are marginal — you
-        pay 10% on the first ~$11,925, 12% on the next ~$36,550, and 22% only on income above ~$48,475.
-        Your actual effective rate on a $65,000 salary (after the $16,100 standard deduction) is about 13-15%.
+        You don't pay your top rate on your entire income — brackets are
+        marginal. On a $65,000 salary as a single filer in 2026:
+      </p>
+      <ul>
+        <li>Standard deduction brings taxable income to $48,900.</li>
+        <li>10% on the first $12,400 = $1,240.</li>
+        <li>12% on the next $36,500 = $4,380.</li>
+        <li><strong>Total federal income tax: $5,620</strong>, which is 8.6% of $65,000 gross.</li>
+      </ul>
+      <p>
+        Your marginal rate is 12% (every extra dollar of taxable income
+        under $50,400 is taxed at 12%); your effective rate on gross pay is
+        about 8.6%.
       </p>
 
-      <SideNote>
-        The standard deduction for 2026 is $16,100 for single filers. This means a resident earning
-        $65,000 has a taxable income of roughly $48,900 — placing most of their income in the 12% bracket
-        with only a small portion in the 22% bracket.
-      </SideNote>
-
-      <Rule />
-
-      <h2>Your Effective Rate as a Resident</h2>
+      <h2>Where your rate is headed</h2>
       <p>
-        At a typical resident salary of around <strong>$65,000</strong>, your <strong>effective federal
-        tax rate</strong> is roughly <strong>13-15%</strong>. This is the weighted average of all the
-        brackets your income passes through — not the 22% marginal rate that applies only to your
-        last dollars of income. Understanding this distinction is critical for making Roth vs Traditional
-        contribution decisions.
+        As an attending earning $400,000 or more, you'll be in the 32–37%
+        marginal bracket. Every dollar you contribute to a Roth account
+        during residency carries a permanent built-in arbitrage — you're
+        paying 12% in tax now instead of 32–37% later.
       </p>
 
-      <Rule />
-
-      <h2>Where Your Rate Is Headed</h2>
+      <h2>Tax moves that matter during residency</h2>
       <p>
-        As an attending physician earning <strong>$400,000 or more</strong>, your marginal federal tax
-        rate will be <strong>32-37%</strong>. This is why Roth contributions during residency are so
-        valuable: you pay 12-22% on the money now instead of 32-37% later. Every dollar you contribute
-        to a Roth account during training carries a permanent, built-in tax arbitrage.
-      </p>
-
-      <Rule />
-
-      <h2>Key Tax Moves During Residency</h2>
-      <p>
-        <strong>Maximize Roth contributions.</strong> Your low bracket makes this the optimal time to pay
-        taxes on retirement contributions and let them grow tax-free for decades.
+        <strong>Maximize Roth contributions.</strong> Your low bracket makes
+        this the optimal time to pay the tax now and let the money grow
+        tax-free for decades.
       </p>
       <p>
-        <strong>Student loan interest deduction.</strong> You can deduct up to <strong>$2,500</strong> of
-        student loan interest paid. This deduction phases out for single filers with MAGI (Modified Adjusted
-        Gross Income) above $80,000, so most residents qualify. You get this even if you take the standard
-        deduction — it's an "above the line" deduction. Your loan servicer sends you a Form 1098-E each
-        January with the amount. Any tax software (TurboTax, FreeTaxUSA, etc.) handles it automatically.
+        <strong>Student loan interest deduction.</strong> You can deduct up
+        to <strong>$2,500</strong> of student loan interest paid. For 2026
+        the deduction phases out between <strong>$85,000 and $100,000</strong>{' '}
+        of MAGI for single filers (and $175,000–$205,000 for joint filers),
+        so most residents qualify fully. This is an above-the-line
+        deduction — you get it even if you take the standard deduction.
+        Your servicer sends you Form 1098-E each January; any tax software
+        handles the deduction automatically.
       </p>
       <p>
-        <strong>HSA (Health Savings Account) contributions if eligible.</strong> If you have a qualifying
-        high-deductible health plan (HDHP), HSA contributions reduce your taxable income while growing
-        tax-free. This is the only account with a tax benefit at contribution, growth, and withdrawal.
+        <strong>HSA contributions</strong> if you have a qualifying
+        high-deductible plan. HSA money is the only account with a tax
+        benefit at contribution, growth, and withdrawal.
       </p>
 
-      <h3>State and local taxes</h3>
+      <h3>State income tax varies a lot</h3>
       <p>
-        State income taxes vary dramatically. Examples: <strong>Texas and Florida</strong> have no state
-        income tax. <strong>Maryland</strong> charges ~7-8% combined state and county. <strong>California's</strong> top
-        rate reaches 13.3%. This matters when comparing job offers.
-      </p>
-
-      <Rule />
-
-      <p style={{
-        fontStyle: 'italic',
-        color: 'var(--color-secondary)',
-        fontSize: '0.9rem',
-      }}>
-        This is not tax advice. Tax law is complex and your situation is unique. Consult a tax
-        professional for guidance specific to your circumstances.
+        Texas and Florida have no state income tax. Maryland is around 7–8%
+        combined state and county. California's top rate is 13.3%. This
+        matters when comparing residency or attending offers.
       </p>
 
       <p className="source">
-        2026 brackets and standard deduction: IRS Revenue Procedure 2025-11.
+        2026 brackets, standard deduction, and student loan interest
+        deduction phase-outs: IRS Rev. Proc. 2025-32. 2027 inflation
+        adjustments: IRS Rev. Proc. 2026-35 (October 2026). Not tax advice —
+        consult a tax professional for your situation.
       </p>
 
-      <RelatedLinks links={[
-        { to: '/accounts', label: 'Retirement Accounts' },
-        { to: '/loans', label: 'Student Loans' },
-        { to: '/calculator', label: 'FI Calculator' },
-      ]} />
+      <Pager path={c.path} />
     </article>
   )
 }

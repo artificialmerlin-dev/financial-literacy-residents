@@ -1,11 +1,6 @@
 /**
- * Post-build script: generates per-route HTML files with correct meta tags.
- *
- * The SPA's index.html has generic meta tags. Search engine crawlers and social
- * media bots that don't execute JavaScript will only see those generic tags.
- * This script copies the built index.html for each route and injects the correct
- * <title>, <meta description>, and Open Graph tags so crawlers see the right
- * metadata even without JS execution.
+ * Post-build: write per-route index.html files with correct meta tags,
+ * so crawlers see the right title/description/OG/canonical without JS.
  */
 
 import { readFileSync, writeFileSync, mkdirSync } from 'fs'
@@ -17,51 +12,39 @@ const distDir = join(__dirname, '..', 'dist')
 const baseUrl = 'https://financial-literacy-residents.vercel.app'
 
 const routes = [
-  {
-    path: '/accounts',
-    title: 'Retirement Accounts for Medical Residents — Roth IRA, 403(b), HSA Limits 2026',
-    description: 'Complete guide to retirement accounts for medical residents: Roth IRA, 403(b), 457(b), HSA contribution limits for 2026, priority order, and why Roth wins during residency.',
-  },
-  {
-    path: '/investing',
-    title: 'Investing for Medical Residents — Why Index Funds Beat Stock Picking',
-    description: 'Why 94% of professional stock pickers lose to index funds, the behavior gap that costs investors thousands, and exactly what to buy in your retirement accounts as a medical resident.',
-  },
-  {
-    path: '/fees',
-    title: 'How 1% Advisory Fees Cost Physicians $1.34 Million — Fee-Only Alternatives',
-    description: 'A 1% financial advisor fee costs a physician $1.34 million over a 35-year career. Learn the difference between fee-only and fee-based advisors, and find fiduciary directories.',
-  },
-  {
-    path: '/taxes',
-    title: 'Tax Strategy for Medical Residents — Brackets, Deductions & Roth Contributions 2026',
-    description: '2026 federal tax brackets, standard deduction, effective tax rates for residents, student loan interest deduction, and why Roth contributions matter during training.',
-  },
-  {
-    path: '/loans',
-    title: 'Student Loan Repayment for Doctors — PSLF vs Aggressive Payoff Calculator',
-    description: 'Compare PSLF forgiveness vs aggressive repayment for medical residents. Interactive calculator, IDR plan comparison (PAYE, IBR, RAP), and the July 2026 PSLF deadline explained.',
-  },
-  {
-    path: '/insurance',
-    title: 'Disability Insurance for Residents — Own-Occupation Coverage & the Big 5 Carriers',
-    description: 'Why medical residents need own-occupation disability insurance, the five riders to insist on, the Big 5 carriers, and why term life beats whole life for physicians.',
-  },
-  {
-    path: '/credit-cards',
-    title: 'Best Credit Cards for Medical Residents — Chase Ultimate Rewards Strategy',
-    description: 'How medical residents can earn free travel with credit card points. The Chase trifecta strategy, how points transfers work, and a concrete example booking a trip to Berlin.',
-  },
-  {
-    path: '/calculator',
-    title: 'Financial Independence Calculator for Physicians — 25x Rule & 4% Withdrawal Rate',
-    description: 'Interactive FI calculator for medical residents and physicians. Enter your income, expenses, and savings to see your FI number, savings rate, and years to financial independence.',
-  },
-  {
-    path: '/resources',
-    title: 'Best Financial Literacy Resources for Doctors — White Coat Investor & More',
-    description: 'Curated list of the best financial literacy resources for medical residents: White Coat Investor, Bogleheads, ChooseFI, Student Loan Planner, and essential books on personal finance.',
-  },
+  { path: '/first-month',
+    title: 'First-Month Financial Checklist for New Residents',
+    description: 'A short checklist of financial steps to take in your first month of residency — accounts to open, forms to file, decisions to defer.' },
+  { path: '/loans',
+    title: 'Student Loans for Medical Residents — PSLF, PAYE, IBR, RAP',
+    description: 'PSLF, PAYE, IBR, and the new RAP plan explained for residents, plus an interactive calculator comparing PSLF, refinancing, and IDR forgiveness.' },
+  { path: '/accounts',
+    title: 'Retirement Accounts for Residents — Roth IRA, 403(b), HSA Limits',
+    description: 'Priority order and 2026/2027 contribution limits for the accounts a resident should actually use.' },
+  { path: '/investing',
+    title: 'Investing for Residents — Index Funds, SPIVA, the Buffett Bet',
+    description: 'The SPIVA data on active fund performance, the Buffett–Protégé bet, and the small set of index funds a resident actually needs.' },
+  { path: '/insurance',
+    title: 'Disability and Life Insurance for Medical Residents',
+    description: 'Own-occupation disability insurance, the riders to insist on, term vs whole life, and what to buy before finishing training.' },
+  { path: '/taxes',
+    title: 'Taxes for Medical Residents — 2026 & 2027 Brackets and Key Moves',
+    description: '2026 and 2027 federal tax brackets, what a $65,000 resident actually owes in federal income tax, and the handful of tax moves that matter during training.' },
+  { path: '/fees',
+    title: 'Financial Advisors for Physicians — The Cost of a 1% Fee',
+    description: 'What a 1% advisory fee actually costs a physician over a career, the difference between fee-only and fee-based, and a short list of fiduciary directories.' },
+  { path: '/ai',
+    title: 'Will AI Take a Physician Job? What Residents Should Know',
+    description: 'A balanced, cited look at how AI is affecting medicine by specialty in 2026, and the financial moves that hold up whichever way the labor market moves.' },
+  { path: '/calculator',
+    title: 'Financial Independence Calculator for Physicians',
+    description: 'Interactive FI calculator — savings rate, 25x FI number, and years to financial independence based on real returns.' },
+  { path: '/credit-cards',
+    title: 'Credit Cards and Travel Rewards for Residents',
+    description: 'The Chase trifecta, how Ultimate Rewards transfers work, and a realistic worked example booking a trip with points.' },
+  { path: '/resources',
+    title: 'Recommended Reading for Physician Finance',
+    description: 'A short list of the physician finance sites, podcasts, and books worth starting with.' },
 ]
 
 const baseHtml = readFileSync(join(distDir, 'index.html'), 'utf-8')
@@ -75,7 +58,6 @@ for (const route of routes) {
       `<meta name="description" content="${route.description}"`
     )
 
-  // Inject OG and Twitter tags before </head>
   const ogTags = [
     `<meta property="og:title" content="${route.title}" />`,
     `<meta property="og:description" content="${route.description}" />`,
