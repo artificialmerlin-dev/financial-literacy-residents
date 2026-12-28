@@ -5,11 +5,11 @@ import { chapterByPath } from '../chapters'
 const faq = [
   {
     question: 'Should I pick individual stocks?',
-    answer: 'Probably not. Over 20 years, roughly 93% of actively managed large-cap US funds underperform the S&P 500 (SPIVA year-end 2025). Individual investors fare worse than the funds they hold because of behavioral mistakes.',
+    answer: 'Probably not. Over 20 years, roughly 93% of actively managed large-cap US funds underperform the S&P 500 (SPIVA year-end 2025). Individual investors do worse than the funds they hold because of behavioral mistakes.',
   },
   {
     question: 'What should a resident actually buy?',
-    answer: 'A single low-cost target-date retirement fund or a total US stock-market index fund. Pick one, contribute to it regularly, and ignore it.',
+    answer: 'One low-cost target-date retirement fund, or a total US stock-market index fund, or a total world stock fund. Pick one, contribute to it regularly, ignore it.',
   },
   {
     question: 'What is the three-fund portfolio?',
@@ -24,25 +24,24 @@ export default function IndexFunds() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} faq={faq} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        You need to invest. The only question is how. The short answer is: a
-        total stock-market or target-date fund, inside your tax-advantaged
-        accounts, forever.
+        You need to invest. The only real question is how. Short answer:
+        a total stock-market, total world, or target-date fund, inside
+        your tax-advantaged accounts, forever.
       </p>
 
       <h2>Takeaway</h2>
       <p>
-        Pick one of these and set up automatic contributions: a target-date
-        retirement fund, a total US stock-market index fund, or the
-        three-fund portfolio (US stocks, international stocks, US bonds).
-        Everything else on this page is why.
+        Pick one of these and set up automatic contributions: a
+        target-date retirement fund, a total US stock-market index fund,
+        a total world stock fund, or the three-fund portfolio. The rest
+        of this page is why.
       </p>
 
       <h2>Why not pick stocks?</h2>
       <p>
-        The data on active management is comprehensive and brutal. The{' '}
-        <strong>SPIVA Scorecard</strong> (S&amp;P Dow Jones Indices)
-        tracks every actively managed US fund and compares it to the
-        appropriate index.
+        The data on active management is ugly. The SPIVA Scorecard (S&amp;P
+        Dow Jones Indices) tracks every actively managed US fund and
+        compares it to the right index.
       </p>
 
       <div className="table-wrap">
@@ -66,67 +65,84 @@ export default function IndexFunds() {
       </p>
 
       <p>
-        These are not cherry-picked numbers. SPIVA accounts for funds that
-        closed or merged, which disproportionately happens to poor
-        performers, so the real failure rate is at least this bad. If the
-        professionals can't beat the index, you probably won't either,
-        especially between call nights.
+        These aren't cherry-picked numbers. SPIVA accounts for funds that
+        closed or merged, which happens to the worst performers, so the
+        real failure rate is at least this bad. If the pros can't beat
+        the index, you probably won't either. Especially between call
+        nights.
       </p>
 
       <h3>The behavior gap</h3>
       <p>
-        Individual investors in good funds underperform those very funds
-        because they buy after prices rise and sell after they fall.
-        Research estimates this behavior gap costs the average investor
-        1–3% a year over long periods — hundreds of thousands of dollars
-        over a career. The problem isn't the fund. It's the investor.
+        Investors in good funds still underperform those funds, because
+        they buy after prices rise and sell after they fall. Research
+        pegs this behavior gap at 1 to 3% a year over long periods.
+        Hundreds of thousands of dollars over a career. The problem isn't
+        the fund. It's the investor.
       </p>
 
       <h3>Survivorship bias</h3>
       <p>
-        You'll hear about the colleague who bought Tesla at $30. You won't
-        hear about the dozens who picked losers or sold too early. The
-        winners tell their stories; the losers stay quiet. This distorts
-        how common stock-picking success actually is — the same way
-        you'd never judge a drug from a case report.
+        You'll hear about the colleague who bought Tesla at $30. You
+        won't hear about the dozens who picked losers or sold too early.
+        Winners talk, losers stay quiet. You wouldn't judge a drug from a
+        single case report. Don't judge an investment strategy from the
+        case reports either.
       </p>
 
       <h2>The Buffett bet</h2>
       <p>
         In 2008 Warren Buffett bet $1 million that a simple S&amp;P 500
-        index fund would beat a hand-picked portfolio of five funds-of-
-        hedge-funds over ten years. The hedge-fund side was chosen by a
-        professional asset manager.
+        index fund would beat a hand-picked portfolio of five
+        funds-of-hedge-funds over ten years. A professional asset manager
+        picked the hedge-fund side.
       </p>
       <p>
-        Over the full ten years the S&amp;P 500 index fund returned
-        roughly <strong>8.5% a year</strong>. The five funds-of-funds
-        returned between <strong>0.3% and 6.5% a year</strong>. After fees,
-        the hedge-fund investors captured only a fraction of the market's
-        gains.
+        Over the full ten years the S&amp;P 500 index fund returned about{' '}
+        <strong>8.5% a year</strong>. The five funds-of-funds returned
+        between <strong>0.3% and 6.5% a year</strong>. Fees ate most of
+        what the hedge funds did make.
       </p>
       <blockquote>
         <p>"Performance comes, performance goes. Fees never falter."</p>
-        <cite>— Warren Buffett, Berkshire Hathaway 2017 annual letter</cite>
+        <cite>Warren Buffett, Berkshire Hathaway 2017 annual letter</cite>
       </blockquote>
 
       <h2>What to buy</h2>
       <p>
-        <strong>If you want zero decisions:</strong> buy one
-        target-date retirement fund (e.g., Vanguard Target Retirement 2065
-        at 0.08%) or one total US stock-market fund (e.g., Vanguard VTSAX
-        at 0.04%, Fidelity FZROX at 0.00%, Schwab SWTSX at 0.03%). A
-        target-date fund shifts automatically from stocks to bonds as you
-        age. A total-stock-market fund is 100% stocks — more growth, more
-        short-term volatility. Either is fine for a resident with 30+ years
-        until retirement.
+        If you want zero decisions, buy one target-date retirement fund
+        (Vanguard Target Retirement 2065 at 0.08%) or one total
+        stock-market fund. A target-date fund shifts from stocks to bonds
+        as you age. A total stock-market fund is 100% stocks. More
+        growth, more short-term swings. Either works for a resident with
+        30-plus years until retirement.
       </p>
 
-      <h3>Three-fund portfolio</h3>
+      <h3>VTSAX vs VT</h3>
       <p>
-        If you want a bit more control, the Bogleheads three-fund portfolio
+        If you pick a Vanguard total stock-market fund, you have two
+        common choices. VTSAX (Vanguard Total Stock Market Index Fund
+        Admiral Shares) holds US stocks only. VT (Vanguard Total World
+        Stock ETF) holds US and international stocks in one fund, so you
+        get international exposure with a single purchase instead of
+        buying a separate international fund.
+      </p>
+      <p>
+        Expense ratios: VTSAX is 0.04%, VT is 0.06% (Vanguard, as of
+        December 24, 2026). An expense ratio is the yearly fee the fund
+        takes out of your money to run itself. 0.06% means $6 a year on
+        every $10,000 you have in the fund. The number looks tiny, but
+        it comes out every year for decades, so small differences in
+        expense ratio add up to real money over a career. That's why the
+        default rule is to pick the cheapest fund that covers what you
+        want to own.
+      </p>
+
+      <h3>The three-fund portfolio</h3>
+      <p>
+        Want a little more control? The Bogleheads three-fund portfolio
         covers US stocks, international stocks, and US bonds with three
-        index funds.
+        separate index funds.
       </p>
       <div className="table-wrap">
         <table>
@@ -146,15 +162,16 @@ export default function IndexFunds() {
         </table>
       </div>
       <p>
-        Expense ratios shown are annual costs. The gap between 0.00% and
-        0.11% looks trivial; over 30 years on a $3M portfolio it compounds
-        to tens of thousands of dollars.
+        The jump from 0.00% to 0.11% looks like nothing. On a $3M
+        portfolio held for 30 years, it's tens of thousands of dollars.
       </p>
 
       <p className="source">
-        Fund data from Vanguard, Fidelity, and Schwab as of late 2026. SPIVA
-        data: S&amp;P Dow Jones Indices, year-end 2025 scorecard. Buffett
-        bet results and quote: Berkshire Hathaway 2017 shareholder letter.
+        Fund data from Vanguard, Fidelity, and Schwab as of late 2026.
+        VTSAX and VT expense ratios from Vanguard, as of December 24,
+        2026. SPIVA data: S&amp;P Dow Jones Indices, year-end 2025
+        scorecard. Buffett bet results and quote: Berkshire Hathaway
+        2017 shareholder letter.
       </p>
 
       <Pager path={c.path} />

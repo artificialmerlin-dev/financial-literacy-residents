@@ -9,17 +9,17 @@ export default function Taxes() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        Your current bracket, and where it is headed, shapes almost every
-        other financial decision during training.
+        Your current bracket, and the one you're headed into, shapes
+        almost every money decision during training.
       </p>
 
       <h2>Takeaway</h2>
       <p>
         You're in the <strong>12% federal bracket</strong> on a typical
-        resident salary. Your <strong>effective</strong> federal income tax
-        rate is only about <strong>8.6%</strong> of gross pay. That's low
-        enough to make Roth contributions nearly automatic — you'll be in a
-        32–37% bracket for the rest of your career.
+        resident salary. Your effective federal income tax rate is only
+        about <strong>8.6%</strong> of gross pay. That's low enough to
+        make Roth contributions a no-brainer. You'll be in a 32 to 37%
+        bracket for the rest of your career.
       </p>
 
       <h2>Federal tax brackets, single filers</h2>
@@ -44,69 +44,70 @@ export default function Taxes() {
         </table>
       </div>
       <p>
-        Standard deduction (single): <strong>$16,100 in 2026</strong>,
+        Standard deduction for single filers: <strong>$16,100 in 2026</strong>,
         $16,600 in 2027.
       </p>
 
       <h3>How brackets actually work</h3>
       <p>
-        You don't pay your top rate on your entire income — brackets are
+        You don't pay your top rate on your whole income. Brackets are
         marginal. On a $65,000 salary as a single filer in 2026:
       </p>
       <ul>
-        <li>Standard deduction brings taxable income to $48,900.</li>
+        <li>Standard deduction takes taxable income down to $48,900.</li>
         <li>10% on the first $12,400 = $1,240.</li>
         <li>12% on the next $36,500 = $4,380.</li>
-        <li><strong>Total federal income tax: $5,620</strong>, which is 8.6% of $65,000 gross.</li>
+        <li><strong>Total federal income tax: $5,620.</strong> That's 8.6% of $65,000 gross.</li>
       </ul>
       <p>
-        Your marginal rate is 12% (every extra dollar of taxable income
-        under $50,400 is taxed at 12%); your effective rate on gross pay is
-        about 8.6%.
+        Your marginal rate is 12%. Every extra dollar of taxable income
+        under $50,400 is taxed at 12%. Your effective rate on gross pay
+        is about 8.6%.
       </p>
 
       <h2>Where your rate is headed</h2>
       <p>
-        As an attending earning $400,000 or more, you'll be in the 32–37%
-        marginal bracket. Every dollar you contribute to a Roth account
-        during residency carries a permanent built-in arbitrage — you're
-        paying 12% in tax now instead of 32–37% later.
+        As an attending earning $400,000-plus, you'll be in the 32 to 37%
+        marginal bracket. Every dollar you put in a Roth account during
+        residency locks in a built-in arbitrage. You pay 12% now instead
+        of 32 to 37% later.
       </p>
 
-      <h2>Tax moves that matter during residency</h2>
+      <h2>Tax moves during residency</h2>
       <p>
-        <strong>Maximize Roth contributions.</strong> Your low bracket makes
-        this the optimal time to pay the tax now and let the money grow
-        tax-free for decades.
+        Maximize Roth contributions. Your low bracket makes this the
+        best time to pay the tax now and let the money grow tax-free
+        for decades.
       </p>
       <p>
-        <strong>Student loan interest deduction.</strong> You can deduct up
-        to <strong>$2,500</strong> of student loan interest paid. For 2026
-        the deduction phases out between <strong>$85,000 and $100,000</strong>{' '}
-        of MAGI for single filers (and $175,000–$205,000 for joint filers),
-        so most residents qualify fully. This is an above-the-line
-        deduction — you get it even if you take the standard deduction.
-        Your servicer sends you Form 1098-E each January; any tax software
-        handles the deduction automatically.
+        Student loan interest deduction. You can deduct up to{' '}
+        <strong>$2,500</strong> of student loan interest paid. For 2026,
+        the deduction phases out between{' '}
+        <strong>$85,000 and $100,000</strong> of MAGI for single filers
+        ($175,000 to $205,000 for joint filers), so most residents
+        qualify fully. It's an above-the-line deduction, which means you
+        get it even if you take the standard deduction. Your servicer
+        sends you Form 1098-E each January. Any tax software handles it.
       </p>
       <p>
-        <strong>HSA contributions</strong> if you have a qualifying
-        high-deductible plan. HSA money is the only account with a tax
-        benefit at contribution, growth, and withdrawal.
+        HSA contributions if you have a qualifying high-deductible
+        plan. The HSA is the only account with a tax benefit at
+        contribution, growth, and withdrawal.
       </p>
 
       <h3>State income tax varies a lot</h3>
       <p>
-        Texas and Florida have no state income tax. Maryland is around 7–8%
-        combined state and county. California's top rate is 13.3%. This
-        matters when comparing residency or attending offers.
+        Texas and Florida have no state income tax. Maryland lands
+        around 7 to 8% combined state and county. California's top rate
+        is 13.3%. It matters when you compare residency or attending
+        offers.
       </p>
 
       <p className="source">
         2026 brackets, standard deduction, and student loan interest
         deduction phase-outs: IRS Rev. Proc. 2025-32. 2027 inflation
-        adjustments: IRS Rev. Proc. 2026-35 (October 2026). Not tax advice —
-        consult a tax professional for your situation.
+        adjustments: IRS Rev. Proc. 2026-35 (October 2026). Not tax
+        advice. Talk to a tax professional for your situation.
       </p>
 
       <Pager path={c.path} />

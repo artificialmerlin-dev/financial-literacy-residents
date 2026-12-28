@@ -20,65 +20,67 @@ export default function Fees() {
       <PageSEO title={c.meta.title} description={c.meta.description} path={c.path} faq={faq} />
       <h1>{c.title}</h1>
       <p className="subtitle">
-        You almost certainly don't need an advisor as a resident. When you do,
-        pay a flat fee, not a percentage of your assets.
+        You almost certainly don't need an advisor as a resident. When
+        you do, pay a flat fee, not a percentage of your assets.
       </p>
 
       <h2>The cost of a 1% fee</h2>
       <p>
-        Consider a physician who invests $40,000 a year for 35 years at a 7%
-        gross return. With no advisory fee, the portfolio ends at about
-        $5.9 million. With a 1% fee each year — reducing the net return to
-        6% — it ends at about $4.8 million. The difference is roughly{' '}
-        <strong>$1.1 million</strong>, and it goes to the advisor.
+        Picture a physician who invests $40,000 a year for 35 years at a
+        7% gross return. With no advisory fee, the portfolio ends at
+        about $5.9 million. Add a 1% fee each year, and the net return
+        drops to 6%, and the portfolio ends at about $4.8 million. The
+        gap is roughly <strong>$1.1 million</strong>, and it goes to the
+        advisor.
       </p>
       <p>
-        On a $5 million portfolio, a 1% assets-under-management fee is
-        $50,000 per year. The index funds the advisor is probably recommending
-        would cost you about <strong>$1,500 to $2,000 a year</strong> if you
-        bought them yourself.
+        On a $5 million portfolio, a 1% assets-under-management fee runs
+        $50,000 a year. The index funds the advisor is probably
+        recommending would cost you about{' '}
+        <strong>$1,500 to $2,000 a year</strong> if you bought them
+        yourself.
       </p>
 
       <h2>Fee-only vs fee-based</h2>
       <p>
-        The language is designed to confuse. A <strong>fee-based</strong>{' '}
-        advisor can still earn commissions on products they sell you. A{' '}
-        <strong>fee-only</strong> advisor is paid only by you — no
-        commissions, no revenue sharing with fund companies. A{' '}
-        <strong>fiduciary</strong> is legally required to act in your best
-        interest; most advisors are not fiduciaries.
+        The language is designed to confuse. A fee-based advisor can
+        still earn commissions on products they sell you. A fee-only
+        advisor is paid only by you. No commissions, no revenue sharing
+        with fund companies. A fiduciary is legally required to act in
+        your best interest. Most advisors aren't fiduciaries.
       </p>
 
       <h2>If you want professional help</h2>
       <p>
-        There are good reasons to hire someone later in your career — complex
-        tax situations, estate planning, behavioral coaching during
-        downturns. When you do, hire a fee-only fiduciary who charges a flat
-        or hourly rate rather than a percentage of your assets. A few
-        directories:
+        There are good reasons to hire someone later in your career.
+        Complex tax situations, estate planning, behavioral coaching
+        during downturns. When you do, hire a fee-only fiduciary who
+        charges a flat or hourly rate rather than a percentage of your
+        assets. A few directories:
       </p>
       <ul>
         <li>
-          <a href="https://napfa.org" target="_blank" rel="noopener noreferrer">NAPFA</a>{' '}
-          — the National Association of Personal Financial Advisors.
+          <a href="https://napfa.org" target="_blank" rel="noopener noreferrer">NAPFA</a>,
+          the National Association of Personal Financial Advisors.
         </li>
         <li>
-          <a href="https://garrettplanningnetwork.com" target="_blank" rel="noopener noreferrer">Garrett Planning Network</a>{' '}
-          — hourly, as-needed planners.
+          <a href="https://garrettplanningnetwork.com" target="_blank" rel="noopener noreferrer">Garrett Planning Network</a>.
+          Hourly, as-needed planners.
         </li>
         <li>
-          <a href="https://xyplanningnetwork.com" target="_blank" rel="noopener noreferrer">XY Planning Network</a>{' '}
-          — fee-only advisors who work with younger professionals.
+          <a href="https://xyplanningnetwork.com" target="_blank" rel="noopener noreferrer">XY Planning Network</a>.
+          Fee-only advisors who work with younger professionals.
         </li>
       </ul>
       <p>
-        You almost certainly do not need a financial advisor during
-        residency. A target-date fund or total-stock-market index fund
-        handles everything you need to decide.
+        As a resident, you almost certainly don't need any advisor at
+        all. A target-date fund or total-stock-market index fund handles
+        everything.
       </p>
 
       <p className="source">
-        Fee-impact numbers assume annual compounding at the stated returns.
+        Fee-impact numbers assume annual compounding at the stated
+        returns.
       </p>
 
       <Pager path={c.path} />
