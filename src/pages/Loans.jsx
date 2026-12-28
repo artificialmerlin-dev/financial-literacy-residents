@@ -1,4 +1,3 @@
-import LoanCalculator from '../components/LoanCalculator'
 import PageSEO from '../components/PageSEO'
 import Pager from '../components/Pager'
 import { chapterByPath } from '../chapters'
@@ -123,8 +122,6 @@ export default function Loans() {
         private loans, fellowship on top of residency — a paid consultation
         with a student-loan specialist is often worth it.
       </p>
-
-      <LoanCalculator />
 
       <p className="source">
         PSLF rules: U.S. Department of Education. SAVE ruling: Eighth

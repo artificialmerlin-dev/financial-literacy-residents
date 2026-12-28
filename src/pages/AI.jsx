@@ -175,8 +175,8 @@ export default function AI() {
         <li>
           <strong>Raise your savings rate.</strong> This is the single
           biggest insulation against any career-income scenario — AI,
-          burnout, early retirement, or just changing your mind. See the{' '}
-          <a href="/calculator">FI calculator</a>.
+          burnout, early retirement, or just changing your mind. See{' '}
+          <a href="/calculator">Financial Independence</a>.
         </li>
         <li>
           <strong>Keep a real emergency fund.</strong> Three to six months

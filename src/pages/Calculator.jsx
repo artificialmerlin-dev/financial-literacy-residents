@@ -1,4 +1,3 @@
-import FICalculator from '../components/FICalculator'
 import PageSEO from '../components/PageSEO'
 import Pager from '../components/Pager'
 import { chapterByPath } from '../chapters'
@@ -23,8 +22,6 @@ export default function Calculator() {
       <p className="subtitle">
         Financial independence is about one number: your savings rate.
       </p>
-
-      <FICalculator />
 
       <h2>Three scenarios</h2>
       <ul>

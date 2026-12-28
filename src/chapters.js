@@ -16,7 +16,7 @@ export const chapters = [
     desc: 'PSLF, PAYE, IBR, RAP, and the end of SAVE.',
     meta: {
       title: 'Student Loans for Medical Residents — PSLF, PAYE, IBR, RAP',
-      description: 'PSLF, PAYE, IBR, and the new RAP plan explained for residents, plus an interactive calculator comparing PSLF, refinancing, and IDR forgiveness.',
+      description: 'PSLF, PAYE, IBR, and the new RAP plan explained for medical residents, with where to run the real numbers on your own loans.',
     },
   },
   {
@@ -81,12 +81,12 @@ export const chapters = [
   },
   {
     path: '/calculator',
-    nav: 'FI Calculator',
-    title: 'Financial Independence Calculator',
-    desc: 'Enter your income and expenses, see your savings rate and years to FI.',
+    nav: 'FI',
+    title: 'Financial Independence',
+    desc: 'Savings rate, the 25× rule, and the 4% rule.',
     meta: {
-      title: 'Financial Independence Calculator for Physicians',
-      description: 'Interactive FI calculator — savings rate, 25x FI number, and years to financial independence based on real returns.',
+      title: 'Financial Independence for Physicians — the 25× and 4% rules',
+      description: 'A short explainer of the savings-rate math behind financial independence: the 25× rule, the 4% rule, and three worked scenarios for residents and attendings.',
     },
   },
   {
